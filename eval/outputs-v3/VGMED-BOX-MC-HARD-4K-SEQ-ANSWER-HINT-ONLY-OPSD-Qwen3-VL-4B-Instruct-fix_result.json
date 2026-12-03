@@ -1,0 +1,22 @@
+{
+  "OmniMedVQA": 0.7190758719884933,
+  "PMC-VQA_test": 0.4755,
+  "PathVQA_test": 0.6472337894110648,
+  "SLAKE_test": 0.71875,
+  "VQA-RAD_test": 0.6175298804780877,
+  "MMMU_Medical_Validation": 0.5103448275862069,
+  "The total score for multiple-choice questions": 0.6737195051451035,
+  "OmniMedVQA_MR (Mag-netic Resonance Imaging)": 0.6816831683168317,
+  "OmniMedVQA_ultrasound": 0.7673559822747416,
+  "OmniMedVQA_OCT (Optical Coherence Tomography": 0.6175438596491228,
+  "OmniMedVQA_Dermoscopy": 0.7123115577889447,
+  "OmniMedVQA_CT(Computed Tomography)": 0.7031642390758412,
+  "OmniMedVQA_X-Ray": 0.8115799803729146,
+  "OmniMedVQA_Microscopy Images": 0.8173076923076923,
+  "OmniMedVQA_Fundus Photography": 0.7428115015974441,
+  "MMMU_Medical_Validation_validation_Public_Health": 0.6333333333333333,
+  "MMMU_Medical_Validation_validation_Diagnostics_and_Laboratory_Medicine": 0.26666666666666666,
+  "MMMU_Medical_Validation_validation_Pharmacy": 0.48148148148148145,
+  "MMMU_Medical_Validation_validation_Basic_Medical_Science": 0.7142857142857143,
+  "MMMU_Medical_Validation_validation_Clinical_Medicine": 0.4666666666666667
+}
