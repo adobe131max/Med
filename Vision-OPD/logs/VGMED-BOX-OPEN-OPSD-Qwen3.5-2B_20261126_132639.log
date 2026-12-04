@@ -1,0 +1,7 @@
+[2026-11-26 14:30:01,463 W 2478013 2478013] network_util.cc:296: Failed to determine local IP via external connectivity to: 8.8.8.8:53, [2001:4860:4860::8888]:53, falling back to hostname resolution
+2026-11-26 14:31:21,414	ERROR services.py:1342 -- Failed to start the dashboard 
+2026-11-26 14:31:21,414	ERROR services.py:1367 -- Error should be written to 'dashboard.log' or 'dashboard.err'. We are printing the last 20 lines for you. See 'https://docs.ray.io/en/master/ray-observability/user-guides/configure-logging.html#logging-directory-structure' to find where the log file is.
+2026-11-26 14:31:21,416	ERROR services.py:1411 -- 
+The last 20 lines of /dat99/priv/jhliu4/gjz/tmp/ray/session_2026-11-26_14-29-58_398275_2478013/logs/dashboard.log (it contains the error message from the dashboard): 
+2026-11-26 14:31:23,217	INFO worker.py:2007 -- Started a local Ray instance.
+[2026-11-26 14:32:26,085 E 2478013 2478013] core_worker_process.cc:224: Failed to register worker to Raylet: IOError: Failed to read data from the socket: End of file worker_id=01000000ffffffffffffffffffffffffffffffffffffffffffffffff
